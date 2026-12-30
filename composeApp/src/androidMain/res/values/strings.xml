@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_tips_label">Tips 快捷操作</string>
+    <string name="widget_tips_description">快速新建笔记或打开文件目录</string>
+    <string name="widget_action_new">新建</string>
+    <string name="widget_action_folder">目录</string>
+</resources>

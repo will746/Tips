@@ -1,0 +1,39 @@
+# Local environment & secrets
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+composeApp/build/
+*.hprof
+*.apk
+*.ap_
+*.aab
+*.dmg
+*.pkg
+.cxx/
+.externalNativeBuild/
+captures/
+
+# IDE & editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS & temporary files
+.DS_Store
+._*
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.tips_backup/

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Tilted deep-violet back card matching Tips app logo -->
+    <group
+        android:pivotX="21"
+        android:pivotY="26"
+        android:rotation="-11">
+        <path
+            android:fillColor="#5E5398"
+            android:pathData="M12,11 L29,11 Q33,11 33,15 L33,38 Q33,42 29,42 L12,42 Q8,42 8,38 L8,15 Q8,11 12,11 Z" />
+    </group>
+    <!-- Front soft periwinkle-violet card matching Tips app logo -->
+    <group
+        android:pivotX="26"
+        android:pivotY="24"
+        android:rotation="3">
+        <path
+            android:fillColor="#8F81F4"
+            android:pathData="M16,7 L34,7 Q38,7 38,11 L38,37 Q38,41 34,41 L16,41 Q12,41 12,37 L12,11 Q12,7 16,7 Z" />
+        <!-- Subtle top sheen -->
+        <path
+            android:fillColor="#1EFFFFFF"
+            android:pathData="M16,7 L34,7 Q38,7 38,11 L38,17 Q25,21 12,17 L12,11 Q12,7 16,7 Z" />
+        <!-- Two-tone diamond emblem -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M25,13.5 L19.2,19.8 L25,26.1 Z" />
+        <path
+            android:fillColor="#DDD8FF"
+            android:pathData="M25,13.5 L30.8,19.8 L25,26.1 Z" />
+        <!-- Two crisp rounded ice-white lines -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M18,30.6 L30.5,30.6"
+            android:strokeColor="#F4F1FF"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.9" />
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M18,35.4 L25.6,35.4"
+            android:strokeColor="#E4DFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.9" />
+    </group>
+</vector>

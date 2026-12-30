@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg_start">#2E2B42</color>
+    <color name="widget_bg_center">#242136</color>
+    <color name="widget_bg_end">#1B1929</color>
+    <color name="widget_glass_sheen_top">#1EFFFFFF</color>
+    <color name="widget_glass_sheen_bottom">#00FFFFFF</color>
+    <color name="widget_container_stroke">#3DA599FF</color>
+    <color name="widget_divider">#33B4A8FF</color>
+    <color name="widget_ripple">#26A599FF</color>
+</resources>
