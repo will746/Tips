@@ -1,5 +1,15 @@
+import java.util.Properties
 import org.jetbrains.compose.desktop.application.dsl.TargetFormat
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+val versionProps = Properties().apply {
+    val versionFile = rootProject.file("version.properties")
+    if (versionFile.exists()) {
+        versionFile.inputStream().use { load(it) }
+    }
+}
+val appVersionName: String = versionProps.getProperty("VERSION_NAME", "1.0.0").trim()
+val appVersionCode: Int = versionProps.getProperty("VERSION_CODE", "1").trim().toIntOrNull() ?: 1
 
 plugins {
     id("com.android.application")
@@ -62,8 +72,8 @@ android {
         applicationId = "com.tips.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = appVersionCode
+        versionName = appVersionName
     }
 
     compileOptions {
@@ -102,7 +112,7 @@ compose.desktop {
         nativeDistributions {
             targetFormats(TargetFormat.Dmg)
             packageName = "Tips"
-            packageVersion = "1.0.0"
+            packageVersion = appVersionName
             macOS {
                 iconFile.set(project.file("icons/tips.icns"))
             }

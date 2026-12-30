@@ -39,6 +39,14 @@
 ./gradlew :composeApp:assembleRelease
 ```
 
+## 文档与版本管理
+
+- [AGENTS.md](AGENTS.md)：AI 协作快速上手指南（技术栈版本、文件定位表、关键约束与历史踩坑）。
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)：系统分层图、完整源码职责清单与核心机制说明。
+- [docs/DESIGN_AND_CONVENTIONS.md](docs/DESIGN_AND_CONVENTIONS.md)：MD3 排版/配色规范与编码测试约定。
+- [docs/VERSIONING.md](docs/VERSIONING.md)：语义化版本、单一版本源（`version.properties`）与发版流程。
+- [CHANGELOG.md](CHANGELOG.md)：版本变更记录。
+
 ## 目录结构
 
 - `composeApp/src/commonMain`：跨平台核心业务逻辑、数据模型、同步引擎、MD3 主题与 Compose UI。
